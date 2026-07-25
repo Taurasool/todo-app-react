@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "user_id": "david_nit",
+      "user_name": "David",
+      "password": "david",
+      "email": "david@outlook.com",
+      "id": "KstsnHynl5U"
+    },
+    {
+      "user_id": "samson",
+      "user_name": "Samson",
+      "password": "sam",
+      "email": "samson@gmail.com",
+      "id": "Wh-aiD37SME"
+    }
+  ],
+  "appointments": [
+    {
+      "title": "React Class",
+      "description": "attend class",
+      "date": "2026-06-10",
+      "user_id": "david_nit",
+      "id": "dGjLJ9of_Xk"
+    },
+    {
+      "id": "84_-T6Wf6Lk",
+      "title": "HTML & CSS Class",
+      "description": "something modified",
+      "date": "2026-06-18",
+      "user_id": "david_nit"
+    },
+    {
+      "title": "Birthday Party",
+      "description": "something",
+      "date": "2026-06-12",
+      "user_id": "david_nit",
+      "id": "qkdoaJTBhl0"
+    },
+    {
+      "id": "TMcO9i436D0",
+      "title": "Meeting with client",
+      "description": "client meeting (updated)",
+      "date": "2026-06-19",
+      "user_id": "david_nit"
+    },
+    {
+      "title": "demo",
+      "description": "demo-app",
+      "date": "2026-06-25",
+      "user_id": "samson",
+      "id": "LG2W4BpiYZA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
